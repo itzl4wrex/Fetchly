@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fetchly</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="titlebar">
+      <div class="brand"><img class="logo-img" src="logo.png" width="30" height="30" alt=""><span>Fetchly</span></div>
+      <label class="search"><span class="ico" data-icon="search"></span>
+        <input id="q" type="search" placeholder="Search downloads" autocomplete="off" spellcheck="false" aria-label="Search downloads"><kbd>Ctrl F</kbd></label>
+    </header>
+    <aside class="sidebar">
+      <nav id="nav" aria-label="Views"></nav>
+      <div class="side-foot">
+        <div id="speedcard" class="summary"></div>
+        <button id="btn-settings" class="nav-item" type="button"><span class="ico" data-icon="settings"></span><span>Settings</span></button>
+      </div>
+    </aside>
+    <main class="main">
+      <div id="banner" class="banner" hidden></div>
+      <div class="toolbar">
+        <div><h1 id="title">All downloads</h1><p id="subtitle"></p></div>
+        <div class="tools">
+          <button id="btn-pause" class="btn ghost" type="button"><span class="ico" data-icon="pause"></span>Pause all</button>
+          <button id="btn-resume" class="btn ghost" type="button"><span class="ico" data-icon="play"></span>Resume all</button>
+          <button id="btn-clear" class="btn ghost" type="button"><span class="ico" data-icon="trash"></span>Clear completed</button>
+          <button id="btn-add" class="btn primary" type="button"><span class="ico" data-icon="plus"></span>Add</button>
+        </div>
+      </div>
+      <div id="list" class="list" role="list"></div>
+    </main>
+    <div id="dropzone" class="dropzone" hidden><div>Drop links here to download them</div></div>
+  </div>
+  <div id="modals"></div>
+  <div id="toasts" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
