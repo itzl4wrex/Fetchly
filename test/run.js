@@ -1,2 +1,0 @@
-'use strict';
-for (const f of ['names', 'store', 'server', 'ipc', 'engine', 'extension', 'logic']) require(`./${f}.test.js`);
